@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wix-food-b61ce79f.zappy5.app/sitemap.xml

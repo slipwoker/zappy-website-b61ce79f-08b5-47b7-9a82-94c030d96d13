@@ -1,0 +1,57 @@
+# Wix&food — Generative Engine Optimization Map
+
+> A קייטרינג ואירוח business.
+
+---
+
+## Pages
+
+### בית
+https://wix-food-b61ce79f.zappy5.app
+גלו כיבוד מקצועי שמספק תוצאות אמיתיות. צרו איתנו קשר עוד היום לייעוץ חינם!
+
+### השירותים שלנו
+https://wix-food-b61ce79f.zappy5.app/services
+גלו את מגוון השירותים שלנו - מגשי אירוח, כיבוד לאירועים משרדיים וקייטרינג מקצועי. פתרונות מותאמים לכל צורך!
+
+### אודות
+https://wix-food-b61ce79f.zappy5.app/about
+למדו על Wix&food - המומחים שלכם לכיבוד מקצועי ומגשי אירוח איכותיים לאירועים משרדיים. ניסיון, מקצועיות ותשוקה לאוכל!
+
+### צור קשר
+https://wix-food-b61ce79f.zappy5.app/contact
+צרו קשר עם Wix&food עוד היום וקבלו הצעת מחיר מותאמת לכיבוד ומגשי אירוח לאירוע המשרדי הבא שלכם. אנחנו כאן בשבילכם!
+
+## Legal & Policy
+
+### Privacy Policy
+https://wix-food-b61ce79f.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://wix-food-b61ce79f.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://wix-food-b61ce79f.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Wix&food
+Wix&food is a business in the קייטרינג ואירוח industry.
+
+## Target Audience
+משרדים וארגונים
+
+## Industry
+קייטרינג ואירוח
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://wix-food-b61ce79f.zappy5.app/sitemap.xml
+- **Robots.txt**: https://wix-food-b61ce79f.zappy5.app/robots.txt
